@@ -37,4 +37,4 @@ I would like to test it with production assistants. The question I want to ask t
 
 Made by [Defne Güveli](https://www.linkedin.com/in/defne-g%C3%BCveli-295527239)
 
-The title font is Courier Prime, used under the [SIL Open Font License](FONT-LICENSE.txt).
+The title font is Courier Prime, used under the [SIL Open Font License](fonts/courier-prime-license.txt).
