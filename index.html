@@ -1,6 +1,6 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-zWX+216FQYYOrvXK1c+13mimRiYndUxCQp5q5iGkVYM='; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Set relay</title>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-1f4JoFq4oE40VjMS8uqXDS7aPtSuponKMPrZ6GVVjXQ='; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Call to Wrap</title>
 <meta name="claude:search" content="A phone tool for production assistants on film and TV shoots. Save requests quickly, focus on high priority, time-sensitive or long-term ones, check the set day (headcount, NDAs, insurance, catering, transport, walkie-talkies, ambulance), group errands into one trip by place, keep receipts and cash, and write a handover message for the next shift, which can paste it in to take over. Saved data is encrypted with a password and locks itself. Pink script-page look with typewriter titles. Similar to a to-do list, errand tracker or shift handover log.">
 <meta name="referrer" content="no-referrer">
 <style>
@@ -172,7 +172,7 @@ const need=drawDay();
 const o=open(),d=done(),st=stops(),q=$('q').value.trim().toLowerCase(),hit=x=>!q||[x.what,x.who,x.place,x.next].join(' ').toLowerCase().includes(q),late=o.filter(x=>x.by&&x.by<Date.now()).length;
 $('h').textContent={requests:'Requests',day:'Set day',trip:'Your trip',handover:'Handover'}[view];
 $('sub').textContent={requests:`${o.length} open${late?`, ${late} late`:''}, ${d.length} done`,trip:st.length?`${st.length} ${st.length>1?'stops':'stop'} for ${st.reduce((a,s)=>a+s.l.length,0)} requests`:'No stops yet',day:need.length?`${heads()} people. ${need.length} ${need.length>1?'things need':'thing needs'} attention`:`${heads()} people. Everything is arranged`,handover:`${o.length} open requests to pass on`}[view];
-$('add').hidden=!!mode||view!=='requests';$('main').hidden=$('nav').hidden=!!mode;$('gate').hidden=!mode;if(mode){$('h').textContent='Set relay';$('sub').textContent=mode==='open'?'Locked':'Protect your list'}for(const v of['requests','day','trip','handover'])$(v).hidden=v!==view;
+$('add').hidden=!!mode||view!=='requests';$('main').hidden=$('nav').hidden=!!mode;$('gate').hidden=!mode;if(mode){$('h').textContent='Call to Wrap';$('sub').textContent=mode==='open'?'Locked':'Protect your list'}for(const v of['requests','day','trip','handover'])$(v).hidden=v!==view;
 document.querySelectorAll('nav button').forEach(b=>b.dataset.v===view?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
 $('eg').hidden=!S.eg;$('find').hidden=S.items.length<8&&!q;
 const F=[['all','All open',()=>true],['high','High priority',x=>x.u===0],['time','Time-sensitive',x=>x.u===1||x.by],['long','Long-term',x=>x.u===3]],fc=F.find(f=>f[0]===focus);

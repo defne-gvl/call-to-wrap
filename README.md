@@ -1,4 +1,4 @@
-# Set relay
+# Call to Wrap
 
 A phone page for production assistants. It catches requests before they get lost, shows what still has to be arranged for the shoot day, and hands open work to the next shift.
 
@@ -15,7 +15,7 @@ I worked in-house and on set for a production company. The office worked 9 to 5,
 - **Requests:** save what is needed, who asked, where and by when. Focus on high priority, time-sensitive or long-term problems.
 - **Set day:** see in red what is not arranged yet: ambulance, NDAs, insurance, meals, transport or walkie-talkies.
 - **Trip:** group errands by place, keep receipts and see how much cash is left.
-- **Handover:** create one message for the group chat. The next person can read it, or paste it into their own Set relay to take over the open requests.
+- **Handover:** create one message for the group chat. The next person can read it, or paste it into their own Call to Wrap to take over the open requests.
 
 ## Privacy and security
 
@@ -29,7 +29,7 @@ This is a prototype. It has not had an independent security review, so please us
 
 ## Try it
 
-Download `index.html` and open it in a browser. It opens with an example day, and nothing is saved until you choose a password.
+Open [the live page](https://defne-gvl.github.io/call-to-wrap/) on your phone, or download `index.html` and open it in a browser. It opens with an example day, and nothing is saved until you choose a password.
 
 ## Next
 
